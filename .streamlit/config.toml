@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#FFD700"             # Gold buttons/highlights
+backgroundColor = "#F2F2F2"          # Light gray main background
+secondaryBackgroundColor = "#E6E6FA" # Lavender sidebar/cards
+textColor = "#4B0082"                # Dark purple text
+font = "sans serif"
